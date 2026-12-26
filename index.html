@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASTMUN’27</title>
+<meta name="claude:search" content="Website of ASTMUN’27, a Model United Nations conference at an aviation high school in Kayseri, Türkiye. Scrolling flies a see-through F-16 up from a night launch, through clouds, to a save-the-date page where the pilot gives a thumbs up. Tabs across the top open our story, committees, mock debate photos, a flip-board schedule, the team and an FAQ, with clouds sweeping past on every change.">
+<meta name="description" content="ASTMUN’27, a Model United Nations conference in Kayseri, Türkiye. Beyond the Skies, Leading the Skies.">
+<meta property="og:title" content="ASTMUN’27">
+<meta property="og:description" content="Beyond the Skies, Leading the Skies. A Model United Nations conference in Kayseri, Türkiye.">
+<meta name="theme-color" content="#050b1e">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Archivo:wdth,wght@62..125,100..900&family=Montserrat:wght@500;600;700&family=Noto+Serif:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="home">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <nav class="tabs" id="tabs" aria-label="Main">
+    <span class="blob" aria-hidden="true"></span>
+    <div class="wing"><i class="rail" aria-hidden="true"></i>
+      <a href="#our-story">Our story</a>
+      <a href="#committees">Committees</a>
+      <a href="#mock-debate">Mock debate</a>
+    </div>
+    <a class="brand" href="#home" aria-label="ASTMUN’27 home"><img src="img/crest.webp" alt="" width="800" height="656"></a>
+    <div class="wing"><i class="rail" aria-hidden="true"></i>
+      <a href="#schedule">Schedule</a>
+      <a href="#our-team">Our team</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- Home -->
+<div class="view" data-name="home">
+  <section class="flight" id="flight" aria-label="ASTMUN’27">
+    <div class="stage" id="stage">
+      <div class="sky"><video id="sky" muted loop playsinline preload="none" poster="media/sky.jpg" data-src="media/sky.mp4" data-phone="media/sky-phone.mp4" tabindex="-1" aria-hidden="true"></video></div>
+      <div class="night" id="night"><video id="launch" muted loop playsinline autoplay preload="auto" poster="media/night.jpg" data-src="media/night.mp4" data-phone="media/night-phone.mp4" tabindex="-1" aria-hidden="true"></video></div>
+      <div class="band" id="band" aria-hidden="true"><img src="img/cloud-top.webp" alt=""><i></i><img src="img/cloud-base.webp" alt=""></div>
+      <canvas id="jet" role="img" aria-label="A see-through F-16 standing on its tail. As you scroll it climbs through the clouds, becomes solid, and slides in close enough to see the pilot give a thumbs up."></canvas>
+      <img class="puff" id="puffa" src="img/puff.webp" alt=""><img class="puff" id="puffb" src="img/puff.webp" alt="">
+
+      <div class="cover" id="cover">
+        <h1 id="title" aria-label="ASTMUN’27">ASTMUN’27</h1>
+        <p class="tagline">Beyond the Skies, Leading the Skies.</p>
+      </div>
+      <p class="what">Model United Nations conference<br>Kayseri, Türkiye</p>
+      <p class="what go">Scroll to take off</p>
+
+      <div class="date" id="date">
+        <h2><span class="save">SAVE THE DATE:</span> <span class="soon">COMING SOON</span></h2>
+        <p>Applications are not open yet. ASTMUN’27 is free to attend.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="rise" aria-hidden="true"><img src="img/cloud-top.webp" alt=""></div>
+  <section class="together" id="together">
+    <img class="descend" src="img/cloud-top.webp" alt="">
+    <div class="photo"><img id="group" src="img/together.jpg" alt="Everyone from the mock debate together on the school stairs, many holding certificates" width="1920" height="1190"></div>
+    <div class="story">
+      <h2>A conference of our own, in only our second year</h2>
+      <p>Our school’s nationally recognized English teachers introduced us to Model UN and gave us the chance to host one ourselves.</p>
+      <p class="cap">The closing ceremony of our mock debate, 26 November 2026</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="string" data-string></div>
+    <div class="cols">
+      <div>
+        <h2>Contact</h2>
+        <dl>
+          <dt>Phone</dt><dd><a href="tel:+905332501470">0533 250 14 70</a></dd>
+          <dt>Email</dt><dd><a href="mailto:businessforselim29@gmail.com">businessforselim29@gmail.com</a></dd>
+          <dt>Instagram</dt><dd><a href="https://www.instagram.com/munforast/" target="_blank" rel="noopener">@munforast</a></dd>
+          <dt>Venue</dt><dd>Mehmet Altun Aviation and Space Technologies Vocational and Technical Anatolian High School, Melikgazi, Kayseri</dd>
+        </dl>
+      </div>
+      <div class="map" id="map">
+        <div class="scope" aria-hidden="true"><i></i></div>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Mehmet+Altun+Havac%C4%B1l%C4%B1k+ve+Uzay+Teknolojileri+Lisesi+Melikgazi+Kayseri">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Our story: the text lives between the two "letter" lines -->
+<div class="view" data-name="our-story" hidden>
+  <div class="film"><video muted loop playsinline preload="none" poster="media/film-story.jpg" data-src="media/film-story.mp4" tabindex="-1" aria-hidden="true"></video><small>Berlin Airlift, US Air Force film, 1948 to 1949</small></div>
+  <div class="page">
+    <h1 tabindex="-1">Our story</h1>
+    <div class="string" data-string id="line"></div>
+    <div class="hung">
+      <!-- letter -->
+      <article class="letter">
+        <img src="img/logo-plain.svg" alt="" width="824" height="595">
+        <p class="open">Let us start by welcoming tomorrow’s leaders to today’s United Nations!</p>
+        <p>Seeing all of you here is a reminder that our team exists to serve the generations to come. We are glad to see such a large and growing group of young adults engaged in global issues and crises. Delegates, together you make the decisions that take hold of the future.</p>
+        <p>Our school drives us towards innovation. And like our great leader Mustafa Kemal Atatürk, we always try our best to get a grip on every aspect of life. We teach the technical and economic aspects of aviation and space. We idolize Nobel Prize-winning scientists and their purpose. We study an additional preparation year for advanced English and technical jargon. We learn French to put us ahead of others.</p>
+        <p>But no matter how gentle a student’s hands might be in the workshop, or how many textbooks they carve through every day, each individual must know how to represent themselves. That is why the team of ASTMUN’27 has worked so hard to assemble the heart and inspiration to make this conference happen.</p>
+        <p>Our school will give its absolute best to offer you, dear delegates, the best learning and debate experience.</p>
+        <p class="close">We hope to simulate a conference that will go down in history.</p>
+      </article>
+      <!-- /letter -->
+    </div>
+  </div>
+</div>
+
+<!-- Committees -->
+<div class="view" data-name="committees" hidden>
+  <div class="film"><video muted loop playsinline preload="none" poster="media/film-committees.jpg" data-src="media/film-committees.mp4" tabindex="-1" aria-hidden="true"></video><small>US Air Force film, 1944 to 1959</small></div>
+  <div class="page">
+    <h1 tabindex="-1">Committees</h1>
+    <div class="string" data-string></div>
+    <p class="lead">Every placard is waiting for its name. Committees and agenda items will appear here as soon as they are announced.</p>
+    <ul class="placards" id="placards">
+      <li><div class="card"><img src="img/logo-plain.svg" alt=""><b>Coming soon</b></div></li>
+      <li><div class="card"><img src="img/logo-plain.svg" alt=""><b>Coming soon</b></div></li>
+      <li><div class="card"><img src="img/logo-plain.svg" alt=""><b>Coming soon</b></div></li>
+      <li><div class="card"><img src="img/logo-plain.svg" alt=""><b>Coming soon</b></div></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Mock debate -->
+<div class="view" data-name="mock-debate" hidden>
+  <div class="film"><video muted loop playsinline preload="none" poster="media/film-mock.jpg" data-src="media/film-mock.mp4" tabindex="-1" aria-hidden="true"></video><small>F-86 Sabres taxiing, Korea, 1955</small></div>
+  <div class="page">
+    <h1 tabindex="-1">Mock debate</h1>
+    <div class="string" data-string></div>
+    <p class="lead">On 26 November 2026 we ran a full rehearsal at our school. Delegates took their seats in committees including the UN Security Council, a Joint Crisis Committee and the Turkish Space Agency, and the day closed with certificates.</p>
+  </div>
+  <div class="reel" id="reel" tabindex="0" aria-label="Mock debate photos, scroll sideways"></div>
+  <div class="page tight"><div class="reelnav"><button class="btn" id="prev" type="button">Previous</button><button class="btn" id="next" type="button">Next</button></div>
+    <h2 class="more">More from the day</h2>
+    <div class="wall" id="wall"></div>
+  </div>
+</div>
+
+<!-- Schedule -->
+<div class="view" data-name="schedule" hidden>
+  <div class="film"><video muted loop playsinline preload="none" poster="media/film-schedule.jpg" data-src="media/film-schedule.mp4" tabindex="-1" aria-hidden="true"></video><small>Berlin Airlift, US Air Force film, 1948 to 1949</small></div>
+  <div class="page">
+    <h1 tabindex="-1">Schedule</h1>
+    <div class="string" data-string></div>
+    <p class="lead">Dates go up on this board as soon as they are confirmed.</p>
+    <div class="board" id="board" aria-hidden="true"><canvas id="flaps"></canvas></div>
+    <ul class="sr" id="boardtext"></ul>
+  </div>
+</div>
+
+<!-- Our team -->
+<div class="view" data-name="our-team" hidden>
+  <div class="film"><video muted loop playsinline preload="none" poster="media/film-team.jpg" data-src="media/film-team.mp4" tabindex="-1" aria-hidden="true"></video><small>Formation flying, US Air Force film, 1944 to 1959</small></div>
+  <div class="page">
+    <h1 tabindex="-1">Our team</h1>
+    <div class="string" data-string id="rope"></div>
+    <ul class="badges" id="badges">
+      <li><div class="hang"><i class="strap"></i><div class="badge"><span class="side">Secretariat</span><img src="img/logo-plain.svg" alt=""><h2 lang="tr">Selim Cıngıllıoğlu</h2></div></div></li>
+      <li><div class="hang"><i class="strap"></i><div class="badge"><span class="side">Secretariat</span><img src="img/logo-plain.svg" alt=""><h2 lang="tr">Çağrı Alıcı</h2></div></div></li>
+      <li><div class="hang"><i class="strap"></i><div class="badge"><span class="side">Secretariat</span><img src="img/logo-plain.svg" alt=""><h2 lang="tr">Mehmet Emin Bozkurt</h2></div></div></li>
+      <li><div class="hang"><i class="strap"></i><div class="badge blank"><span class="side">Team</span><img src="img/logo-plain.svg" alt=""><h2>More names coming soon</h2></div></div></li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="view" data-name="faq" hidden>
+  <div class="film"><video muted loop playsinline preload="none" poster="media/film-faq.jpg" data-src="media/film-faq.mp4" tabindex="-1" aria-hidden="true"></video><small>Berlin Airlift radio room, US Air Force film, 1948 to 1949</small></div>
+  <div class="page">
+    <h1 tabindex="-1">FAQ</h1>
+    <div class="string" data-string></div>
+    <div class="faq" id="faqs">
+      <section>
+        <h2>Model UN</h2>
+        <details open><summary>What is Model United Nations?</summary><div><p>A simulation where students act as delegates of countries or characters. You research a position, give speeches, negotiate and vote on solutions to real problems.</p></div></details>
+        <details><summary>I have never done an MUN. Can I join?</summary><div><p>Yes. Everyone has a first conference. Read your study guide, learn your position, and ask your chairs whenever you are unsure.</p></div></details>
+        <details><summary>What is a crisis committee?</summary><div><p>A committee where news arrives during the session. Delegates answer with directives, and every decision changes what happens next.</p></div></details>
+        <details><summary>What should I wear?</summary><div><p>Formal or business dress is the usual MUN custom.</p></div></details>
+        <details><summary>Which language will we use?</summary><div><p>English, in committee and in the study guides.</p></div></details>
+      </section>
+      <section>
+        <h2>ASTMUN’27</h2>
+        <details open><summary>When is it, and how do I apply?</summary><div><p>The date will be announced soon. Applications are not open yet. Both will appear on this site first.</p></div></details>
+        <details><summary>How much does it cost?</summary><div><p>Nothing. ASTMUN’27 is free to attend.</p></div></details>
+        <details><summary>Where is it?</summary><div><p>At Mehmet Altun Aviation and Space Technologies Vocational and Technical Anatolian High School in Melikgazi, Kayseri.</p></div></details>
+        <details><summary>Who organizes it?</summary><div><p>Students of the school, with the English teachers who introduced us to Model UN.</p></div></details>
+        <details><summary>Is there accommodation?</summary><div><p>Details will be shared together with the applications.</p></div></details>
+      </section>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="foot">
+  <img src="img/logo.svg" alt="ASTMUN" width="824" height="595">
+  <p><a href="tel:+905332501470">0533 250 14 70</a><br><a href="mailto:businessforselim29@gmail.com">businessforselim29@gmail.com</a><br><a href="https://www.instagram.com/munforast/" target="_blank" rel="noopener">Instagram: @munforast</a></p>
+  <p class="credit">© 2026 ASTMUN. Aircraft and cloud footage from US military and NOAA public domain archives. The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.</p>
+</footer>
+
+<div class="clouds" id="clouds" aria-hidden="true"><div class="bank"><img src="img/cloud-side.webp" alt=""><i></i><img src="img/cloud-side.webp" alt=""></div><img class="wisp" src="img/puff.webp" alt=""><img class="wisp" src="img/puff.webp" alt=""></div>
+<dialog id="box" aria-label="Photo"><img alt=""><p></p><form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<script src="app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="jet-shape.js"></script>
+<script src="jet-ao.js"></script>
+<script src="pilot.js"></script>
+<script src="jet.js"></script>
+<script>window.startJet && startJet();</script>
+</body>
+</html>
