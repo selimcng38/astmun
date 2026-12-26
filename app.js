@@ -280,7 +280,7 @@
   });
 
   /* ---------- the live Google map loads on the real site; previews block it ---------- */
-  if (!/claude|anthropic/i.test(location.hostname) && location.protocol !== 'file:') { var m = document.createElement('iframe'); m.title = 'Map to the school'; m.loading = 'lazy'; m.src = 'https://www.google.com/maps?q=Mehmet+Altun+Havac%C4%B1l%C4%B1k+ve+Uzay+Teknolojileri+Lisesi+Melikgazi+Kayseri&output=embed'; $('#map').appendChild(m); }
+  if (!/claude|anthropic/i.test(location.hostname) && location.protocol !== 'file:') { var m = document.createElement('iframe'); m.title = 'Map to the school'; m.loading = 'lazy'; m.src = 'https://www.google.com/maps?q=Mehmet+Altun+Havac%C4%B1l%C4%B1k+ve+Uzay+Teknolojileri+Lisesi+Melikgazi+Kayseri&output=embed'; $('#map').insertBefore(m, $('#map .btn')); }
 
   /* ---------- run ---------- */
   addEventListener('scroll', function () { top.classList.toggle('small', scrollY > 90); }, { passive: true });

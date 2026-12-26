@@ -35,7 +35,7 @@ h1:focus { outline: none; }
 .wing a:hover { transform: translateY(4px); background: rgba(24, 48, 112, .8); } .wing a[aria-current] { color: #071636; background: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
 .day .wing a:not([aria-current]), .cloudy .wing a:not([aria-current]) { background: rgba(8, 20, 56, .74); }
 .brand { display: block; width: clamp(150px, 14.6vw, 214px); pointer-events: auto; transform-origin: 50% 50%; transition: transform .7s var(--bounce); } .brand img { width: 100%; opacity: .96; transition: transform .8s var(--bounce); } .brand:hover img { transform: scale(1.06); }
-.small .tabs { transform: translateY(-46px); } .small .brand { transform: scale(.60); }
+.small .tabs { transform: translateY(calc(34px - clamp(61px, 6vw, 88px))); } .small .brand { transform: scale(.60); }
 .blob { position: absolute; left: 0; width: 60px; border-radius: 12px; background: linear-gradient(90deg, var(--mint), var(--sky)); opacity: 0; will-change: transform, width; }
 
 /* home: night deck, climb, sky */
@@ -80,7 +80,7 @@ h1:focus { outline: none; }
 .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(48px, 7vw, 120px); margin-top: clamp(20px, 3vw, 48px); align-items: stretch; }
 .contact h2 { font-size: clamp(32px, 4.4vw, 64px); } dl { margin: 34px 0 0; } dt { font-weight: 700; color: var(--gold); margin-top: 26px; } dd { margin: 2px 0 0; font-size: 18px; overflow-wrap: anywhere; max-width: 40ch; } dd a { color: var(--ice); }
 .map { position: relative; min-height: 460px; border-radius: 26px; overflow: hidden; background: radial-gradient(circle at 50% 44%, #1b408c, #0a1b48 68%); display: flex; align-items: flex-end; justify-content: center; padding: 26px; }
-.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; } .map .btn { position: relative; z-index: 1; box-shadow: 0 8px 26px rgba(3, 8, 24, .4); }
+.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; } .map iframe ~ .btn, .map:has(iframe) .btn { display: none; } .map .btn { position: relative; z-index: 1; box-shadow: 0 8px 26px rgba(3, 8, 24, .4); }
 .scope { position: absolute; left: 50%; top: 43%; width: min(330px, 78%); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: repeating-radial-gradient(circle, transparent 0 53px, rgba(148, 185, 255, .5) 53px 55px); overflow: hidden; }
 .scope::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, rgba(205, 255, 216, .55), transparent 80deg); animation: sweep 5s linear infinite reverse; }
 .scope i { position: absolute; left: 50%; top: 50%; width: 18px; height: 18px; margin: -9px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 8px rgba(240, 187, 43, .25); }
@@ -147,7 +147,7 @@ details > div { overflow: hidden; } details p { padding: 0 26px 26px; line-heigh
 .bank { --e: calc(112vh * .5531); position: absolute; top: -6vh; left: 0; height: 112vh; width: calc(130vw + 2 * var(--e)); will-change: transform; } .bank i { position: absolute; top: 0; bottom: 0; left: calc(var(--e) * .64); right: calc(var(--e) * .64); background: #ccdbf4 url(img/cloud-mid.webp) 0 0 / auto 100%; } .bank img { position: absolute; z-index: 1; top: 0; left: 0; width: var(--e); height: 100%; max-width: none; } .bank i + img { left: auto; right: 0; transform: scaleX(-1); }
 .wisp { position: absolute; left: 0; top: 0; width: max(52vw, 440px); max-width: none; will-change: transform; }
 
-@media (max-width: 1000px) { .wing { padding: 0 6px; gap: 10px 6px; } .tabs { gap: 14px; } .wing a { font-size: 13.5px; font-stretch: 84%; } .brand { width: 138px; } .placards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1000px) { .wing { padding: 0 6px; gap: 10px 6px; } .tabs { gap: 14px; } .wing a { font-size: 13.5px; font-stretch: 84%; } .brand { width: 138px; } .small .tabs { transform: translateY(-23px); } .placards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) {
   :root { --bar: 124px; } body { font-size: 16.5px; line-height: 1.7; }
   .top { padding: 10px 12px 0; } .top::before { height: 128px; background: linear-gradient(rgba(5, 11, 30, .95) 72%, transparent); }
